@@ -11,4 +11,4 @@ def test_interface_streamlit():
     app_path = Path(__file__).resolve().parent.parent / "app.py"
     at = AppTest.from_file(str(app_path)).run()
     assert not at.exception
-    assert at.title[0].value == "Tableau de bord des ventes"
+    assert at.title[0].value == "Tableau de bord des ventes 2027"
